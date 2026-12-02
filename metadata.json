@@ -1,0 +1,6 @@
+{
+  "name": "Duitku",
+  "description": "Aplikasi pencatat pemasukan dan pengeluaran keuangan harian dan bulanan offline-first dengan grafik interaktif, budget bulanan, transaksi berulang, ekspor CSV/JSON, dan kunci PIN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
